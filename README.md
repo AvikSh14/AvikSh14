@@ -31,6 +31,8 @@ $ cat now.txt
 
 - 🔍 **[Fraud Detection Pipeline](https://github.com/AvikSh14/fraud-detection-pipeline)** · a real time card fraud detection system built as small services. Kotlin services stream transactions through **Apache Kafka**, an **Apache Flink** job detects suspicious activity, and a **Spring Boot** service with **PostgreSQL** stores the alerts. Work in progress, built in the open.
 - 🌐 **[Portfolio](https://avik-portfolio-inky.vercel.app/)** · my personal site with Next.js and React, including an interactive terminal
+- 🤖 **[Job Radar](https://github.com/AvikSh14/job-radar)** · a daily job scanner built with **n8n**. It fetches new postings, removes duplicates in **Supabase Postgres**, scores each one with the **Claude API** using structured JSON output and sends the best matches to **Telegram**. Running every morning on n8n Cloud.
+- 🇩🇪 **[Einbürgerungstest Prep](https://lid-web-three.vercel.app/)** · a web app for practising Germany's citizenship test, built with **Next.js**, **React** and **TypeScript**. About 460 statically generated question pages in German and English, with progress saved in the browser.
 
 ## 📱 Apps I've shipped
 
